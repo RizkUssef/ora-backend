@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d50efad3ae898045f3480bde40dce049",
+    "content-hash": "3637d13e25f374b07f8d1406ec936c18",
     "packages": [
         {
             "name": "brick/math",
@@ -3307,16 +3307,16 @@
         },
         {
             "name": "rizkussef/laravel-sql-to-migration",
-            "version": "v1.0.9",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/RizkUssef/laravel-sql-to-migration.git",
-                "reference": "aa1fa5b90bceb87e525b3ca94cbadd2c299f59fe"
+                "reference": "c4f7e84cfcf19ec83f896d88426c845d9602753a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/RizkUssef/laravel-sql-to-migration/zipball/aa1fa5b90bceb87e525b3ca94cbadd2c299f59fe",
-                "reference": "aa1fa5b90bceb87e525b3ca94cbadd2c299f59fe",
+                "url": "https://api.github.com/repos/RizkUssef/laravel-sql-to-migration/zipball/c4f7e84cfcf19ec83f896d88426c845d9602753a",
+                "reference": "c4f7e84cfcf19ec83f896d88426c845d9602753a",
                 "shasum": ""
             },
             "require": {
@@ -3365,9 +3365,9 @@
             ],
             "support": {
                 "issues": "https://github.com/RizkUssef/laravel-sql-to-migration/issues",
-                "source": "https://github.com/RizkUssef/laravel-sql-to-migration/tree/v1.0.9"
+                "source": "https://github.com/RizkUssef/laravel-sql-to-migration/tree/v1.2.0"
             },
-            "time": "2025-07-22T11:00:15+00:00"
+            "time": "2026-06-07T22:47:14+00:00"
         },
         {
             "name": "symfony/clock",
