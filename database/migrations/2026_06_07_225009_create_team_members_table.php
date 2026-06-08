@@ -17,7 +17,6 @@ return new class extends Migration
             $table->string('photo_url', 500)->nullable()->default('NULL');
             $table->integer('sort_order')->default('0');
             $table->integer('is_active')->default('1');
-            $table->timestamp('created_at')->default('CURRENT_TIMESTAMP');
             $table->timestamps();
         });
     }

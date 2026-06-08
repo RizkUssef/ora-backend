@@ -21,8 +21,6 @@ return new class extends Migration
             $table->text('message')->nullable();
             $table->string('status')->default('NEW');
             $table->string('source')->default('WEBSITE');
-            $table->timestamp('created_at')->default('CURRENT_TIMESTAMP');
-            $table->timestamp('updated_at')->default('CURRENT_TIMESTAMP');
             $table->index('status', 'idx_inq_status');
             $table->index('event_date', 'idx_inq_date');
             $table->foreign('package_id', 'fk_inq_package')->references('id')->on('packages')->onDelete('NO ACTION')->onUpdate('NO ACTION');

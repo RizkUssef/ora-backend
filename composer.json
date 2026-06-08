@@ -12,6 +12,7 @@
         "php": "^8.3",
         "laravel/framework": "^13.8",
         "laravel/tinker": "^3.0",
+        "rizkussef/laravel-crud-api": "^1.5",
         "rizkussef/laravel-sql-to-migration": "^1.2"
     },
     "require-dev": {

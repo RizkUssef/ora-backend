@@ -17,7 +17,6 @@ return new class extends Migration
             $table->string('payment_date');
             $table->string('reference_number', 100)->nullable()->default('NULL');
             $table->text('notes')->nullable();
-            $table->timestamp('created_at')->default('CURRENT_TIMESTAMP');
             $table->foreign('booking_id', 'fk_bp_booking')->references('id')->on('bookings')->onDelete('cascade')->onUpdate('NO ACTION');
             $table->timestamps();
         });

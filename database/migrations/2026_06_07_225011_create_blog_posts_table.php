@@ -19,8 +19,6 @@ return new class extends Migration
             $table->unsignedBigInteger('author_id')->nullable()->default('NULL');
             $table->string('status')->default('DRAFT');
             $table->timestamp('published_at')->nullable()->default('NULL');
-            $table->timestamp('created_at')->default('CURRENT_TIMESTAMP');
-            $table->timestamp('updated_at')->default('CURRENT_TIMESTAMP');
             $table->index('status', 'idx_bp_status');
             $table->index('published_at', 'idx_bp_published_at');
             $table->foreign('author_id', 'fk_bp_author')->references('id')->on('team_members')->onDelete('NO ACTION')->onUpdate('NO ACTION');

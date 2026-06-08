@@ -26,8 +26,6 @@ return new class extends Migration
             $table->timestamp('deposit_paid_at')->nullable()->default('NULL');
             $table->string('status')->default('PENDING');
             $table->text('notes')->nullable();
-            $table->timestamp('created_at')->default('CURRENT_TIMESTAMP');
-            $table->timestamp('updated_at')->default('CURRENT_TIMESTAMP');
             $table->string('uq_bookings_date')->nullable();
             $table->index('status', 'idx_bk_status');
             $table->foreign('inquiry_id', 'fk_bk_inquiry')->references('id')->on('inquiries')->onDelete('NO ACTION')->onUpdate('NO ACTION');

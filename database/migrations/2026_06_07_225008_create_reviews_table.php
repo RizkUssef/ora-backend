@@ -21,7 +21,6 @@ return new class extends Migration
             $table->string('photo_url', 500)->nullable()->default('NULL');
             $table->integer('is_featured')->default('0');
             $table->integer('is_approved')->default('0');
-            $table->timestamp('created_at')->default('CURRENT_TIMESTAMP');
             $table->index('is_featured', 'idx_rv_featured');
             $table->index('is_approved', 'idx_rv_approved');
             $table->foreign('booking_id', 'fk_rv_booking')->references('id')->on('bookings')->onDelete('NO ACTION')->onUpdate('NO ACTION');

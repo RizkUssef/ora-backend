@@ -13,7 +13,6 @@ return new class extends Migration
             $table->id();
             $table->string('key', 100);
             $table->text('value')->nullable();
-            $table->timestamp('updated_at')->default('CURRENT_TIMESTAMP');
             $table->timestamps();
         });
     }
